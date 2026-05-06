@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stayel.css">
+    <title>product-management-system</title>
+</head>
+<body>
+    <div class="cruds">
+        <div class="head">
+            <h1>cruds</h1>
+            <p>product management system</p>
+        </div>
+        <div class="inputs">
+            <input type="text" placeholder="Title" id="title">
+            <div class="price-input">
+                <input type="number" placeholder="price" id="price">
+                <input type="number" placeholder="taxes" id="taxes">
+                <input type="number" placeholder="ads" id="ads">
+                <input type="number" placeholder="discount" id="discount">
+                <p id="total"></p>
+            </div>
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="category" id="category">
+            <button id="submit">Create</button>
+        </div>
+        <div class="outputs">
+            <div class="search-block">
+                <input type="text" placeholder="search.." id="search-input">
+                <div class="button-search">
+                    <button class="search" id="searchTitel">Search By Titel</button>
+                    <button class="search" id="searchCategory">Search By Category</button>
+                </div>
+            </div>
+            <div id="delete-all"></div>
+            <div class="data">
+            <table>
+                <thead>
+                    <th>id</th>
+                    <th>title</th>
+                    <th>price</th>
+                    <th>taxes</th>
+                    <th>ads</th>
+                    <th>discount</th>
+                    <th>total</th>
+                    <th>category</th>
+                    <th>update</th>
+                    <th>delete</th>
+                </thead>
+                <tbody id="tbody">
+                
+                </tbody>
+            </table>
+            </div>
+        </div>
+        
+    </div>
+<script src="main.js"></script>
+</body>
+</html>

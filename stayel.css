@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #222;
+    color: #fff;
+
+}
+.cruds{
+    width: 80%;
+    margin: auto;
+}
+.head{
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+input{
+    width: 100%;
+    padding: 5px 10px;
+    outline: none;
+    border: 1px solid #302f2fe4;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    background-color: #0a0a0a75;
+    color: white;
+}
+.price-input{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.price-input p{
+    background-color: rgba(255, 0, 0, 0.565);
+    margin-bottom: 5px;
+    font-size: 12px;
+    padding: 5px 3px;
+    border-radius: 3px;
+    color: #dedddd;
+}
+.price-input p::before{
+    content: "Total:";
+    color: rgb(255, 255, 255);
+    font-weight: 900;
+}
+#submit{
+    width: 100%;
+    background-color:#1592e665;
+    border: 1px solid #078ce6;
+    padding: 7px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    transition: 0.4s;
+    width: 100%;
+    margin-top: 15px;
+}
+#submit:hover{
+    background-color:#129af4;
+    letter-spacing: 1.5px;
+}
+.search-block{
+    margin-top: 12px;
+}
+.button-search{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+.button-search button{
+    width: 40%;
+    padding: 5px 0;
+    border-radius: 3px;
+    outline: none;
+    border: 1px solid #1593E6 ;
+    background-color: #1592e626;
+    /* opacity: 0.5; */
+    color: #fff;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.button-search button:hover{
+    background-color: #1592e6a3;
+    
+}
+.data{
+    overflow: auto;
+    max-height: 400px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 0;
+}
+table{
+    width: 100%;
+    text-align: center;
+    /* margin-top: 20px; */
+    border-collapse: collapse;
+    border-radius: 3px;
+}
+thead{
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+}
+table thead th{
+    text-transform: uppercase;
+    background-color: #023852;
+    letter-spacing: 1px;
+    padding: 7px 5px;
+}
+td{
+    padding: 5px;
+    border-top: 1px solid #444;
+
+}
+tbody{
+    max-height: 300px;
+    overflow-y: auto;
+}
+tbody tr:nth-child(even){
+    background-color: #333;
+}
+#update,#delete{
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: 0.4s;
+}
+#update{
+    background-color: rgba(68, 86, 221, 0.419);
+}
+#update:hover{
+    background-color: rgb(68, 86, 221);
+}
+#delete{
+    background-color: rgba(255, 0, 0, 0.565);
+}
+#delete:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+#deleteAll{
+    border: 1px solid rgb(255, 0, 0);
+    background-color: rgba(255, 0, 0, 0.208);
+    padding: 7px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    transition: 0.4s;
+    width: 100%;
+    margin-top: 15px;
+}
+#deleteAll:hover{
+    background-color: rgb(255, 0, 0);
+    letter-spacing: 1px;
+}
+
+
+/* شريط التمرير */
+::-webkit-scrollbar {
+    height: 5px;   /* للتمرير الأفقي */
+    width: 5px;    /* للتمرير الرأسي */
+}
+
+/* الخلفية بتاعة الاسكرول */
+::-webkit-scrollbar-track {
+    background: #222;      /* رمادي غامق يناسب الخلفية */
+    border-radius: 10px;
+}
+
+/* الجزء المتحرك */
+::-webkit-scrollbar-thumb {
+    background: #5b5a5a;  /* أزرق × أحمر */
+    border-radius: 10px;
+}
+
+
+
